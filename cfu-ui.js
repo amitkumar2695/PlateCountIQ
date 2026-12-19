@@ -2,6 +2,9 @@
   'use strict';
   const key='cfucounter-feedback-disabled-v1';
   const doc=document;
+  const projectPath=location.pathname.split('/').filter(Boolean)[0];
+  if(projectPath==='PlateCountIQ'){for(const a of doc.querySelectorAll('a[href^="https://github.com/amitkumar2695/ColonyCounter/"]'))a.href=a.getAttribute('href').replace('/ColonyCounter/','/PlateCountIQ/');}
+
   const get=id=>doc.getElementById(id);
   const about=get('cfu-about'),popup=get('cfu-feedback-popup');
   if(!about||!popup)return;

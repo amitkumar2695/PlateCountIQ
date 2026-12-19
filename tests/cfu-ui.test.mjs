@@ -16,9 +16,9 @@ class Target{
  scrollIntoView(){this.scrolled=true}
 }
 function harness(persist={}){
- const doc=new Target();const window=new Target();const els=new Map();const get=id=>{if(!els.has(id))els.set(id,new Target(id));return els.get(id)};doc.getElementById=get;
- get('cfu-feedback-open').href='https://github.com/amitkumar2695/ColonyCounter/issues/new';
- vm.runInNewContext(script,{document:doc,window,localStorage:{getItem:k=>persist[k],setItem:(k,v)=>persist[k]=v},URLSearchParams,encodeURIComponent,setTimeout:f=>{f();return 1},clearTimeout:()=>{}});
+ const doc=new Target();doc.querySelectorAll=()=>[];const window=new Target();const els=new Map();const get=id=>{if(!els.has(id))els.set(id,new Target(id));return els.get(id)};doc.getElementById=get;
+ get('cfu-feedback-open').href='https://github.com/amitkumar2695/PlateCountIQ/issues/new';
+ vm.runInNewContext(script,{document:doc,window,location:{pathname:"/PlateCountIQ/"},localStorage:{getItem:k=>persist[k],setItem:(k,v)=>persist[k]=v},URLSearchParams,encodeURIComponent,setTimeout:f=>{f();return 1},clearTimeout:()=>{}});
  return {get,window,doc,persist};
 }
 for(const format of ['PNG','Excel','PDF'])test('post-export prompt for '+format,()=>{
@@ -34,5 +34,5 @@ test('compiled report hooks, privacy and offline pre-cache contract',()=>{
  for(const format of ['PNG','Excel','PDF'])assert.ok(bundle.includes('detail:`'+format+'`'));
  assert.equal((bundle.match(/cfucounter:export/g)||[]).length,3);assert.ok(bundle.includes('indexedDB.open(`plate-review-03`,3)'));
  const html=readFileSync(resolve(dir,'index.html'),'utf8');assert.ok(html.includes('Privacy Policy'));assert.ok(html.includes('Terms of Use'));assert.ok(html.includes('Intended Use'));assert.ok(html.includes('Software Licensing'));assert.ok(!/donat|support CFUCounter|cfu-support/i.test(html));assert.ok(!bundle.includes('cfucounter:support'));assert.ok(html.includes('connect-src \'self\''));
- const sw=readFileSync(resolve(dir,'sw.js'),'utf8');let paths=JSON.parse(sw.match(/^const files=(\[.*?\]),version=/)[1]);let scope=JSON.parse(readFileSync(resolve(dir,'manifest.webmanifest'),'utf8')).scope;for(const p of paths){assert.ok(p.startsWith(scope));assert.ok(readFileSync(resolve(dir,p.slice(scope.length))).length>0)} assert.ok(paths.some(p=>p.endsWith('cfu-ui.js')));assert.ok(paths.some(p=>p.endsWith('cfu-ui.css')));
+ const sw=readFileSync(resolve(dir,'sw.js'),'utf8');let paths=JSON.parse(sw.match(/,files=(\[.*?\])\.map/)[1]);const manifest=JSON.parse(readFileSync(resolve(dir,'manifest.webmanifest'),'utf8'));assert.equal(manifest.name,'PlateCountIQ');assert.equal(manifest.short_name,'PlateCountIQ');assert.equal(manifest.scope,'./');assert.equal(manifest.start_url,'./');for(const p of paths){assert.ok(!p.startsWith('/'));assert.ok(readFileSync(resolve(dir,p)).length>0)}assert.ok(!bundle.includes('/ColonyCounter/'));assert.ok(html.includes('PlateCountIQ')); assert.ok(paths.some(p=>p.endsWith('cfu-ui.js')));assert.ok(paths.some(p=>p.endsWith('cfu-ui.css')));
 });

@@ -28,7 +28,7 @@
       try {
         await prompt.prompt();
         const result = await prompt.userChoice;
-        status.textContent = result.outcome === "accepted" ? "Install accepted. Look for CFUcounter in your app launcher." : "Installation cancelled. You can use the manual instructions below.";
+        status.textContent = result.outcome === "accepted" ? "Install accepted. Look for PlateCountIQ in your app launcher." : "Installation cancelled. You can use the manual instructions below.";
       } catch {
         status.textContent = "Use the browser installation instructions below.";
       } finally { install.disabled = false; updatePrompt(); }
