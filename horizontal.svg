@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="256" viewBox="0 0 1140 256" role="img"><title>ColonyCounter</title><g fill="#102C45">
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="256" viewBox="0 0 1140 256" role="img"><title>CFUcounter</title><g fill="#102C45">
 <circle cx="105" cy="145" r="101"/>
 <circle cx="105" cy="145" r="92" fill="#FFF7E4"/>
 <circle cx="105" cy="145" r="86" fill="#006F70"/>
@@ -8,4 +8,4 @@
 <circle cx="170" cy="77" r="63"/>
 <circle cx="170" cy="77" r="50" fill="#006F70"/>
 <circle cx="170" cy="77" r="23" fill="#FFF7E4"/>
-<path d="M135 73A36 36 0 0 1 161 42" stroke="#FFF7E4" stroke-width="6" fill="none"/></g></g><g font-family="Segoe UI,Arial,sans-serif" fill="#102C45"><text x="284" y="146" font-size="112" font-weight="700" letter-spacing="-4" textLength="817" lengthAdjust="spacingAndGlyphs">Colony<tspan fill="#006F70">Counter</tspan></text><text x="291" y="213" font-size="32" textLength="807" lengthAdjust="spacingAndGlyphs">Digital Microbial Colony Counting &amp; Plate Analysis</text></g></svg>
+<path d="M135 73A36 36 0 0 1 161 42" stroke="#FFF7E4" stroke-width="6" fill="none"/></g></g><g font-family="Segoe UI,Arial,sans-serif" fill="#102C45"><text x="284" y="146" font-size="112" font-weight="700" letter-spacing="-4" textLength="685" lengthAdjust="spacingAndGlyphs">CFU<tspan fill="#006F70">counter</tspan></text><text x="291" y="213" font-size="32" textLength="650" lengthAdjust="spacingAndGlyphs">Image Review &amp; Annotation</text></g></svg>

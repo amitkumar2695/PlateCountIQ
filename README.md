@@ -1,11 +1,9 @@
-# ColonyCounter
+# CFUcounter
 
 Compiled static release for GitHub Pages at https://amitkumar2695.github.io/ColonyCounter/.
 
-Publish the main branch from the repository root in Settings → Pages. The already-compiled release needs no build workflow. It contains UI-R6, EXPORT-3COUNTS-R4 and the approved ColonyCounter branding. Application data stays in browser-local storage; use the application backup and restore controls to move saved reviews between origins. Never add photos, project records or backup files to this public repository.
+This repository contains deployment files; keep the editable source separately. User data is designed to stay in browser-local storage; export and restore backups before changing browser origins. Never add photos, project records or backup files to this public repository. Existing internal storage identifiers are retained for continuity.
 
-This repository contains deployment files only. Keep the editable source separately.
+UI-R7: refreshed branding, privacy policy, terms, intended-use and licensing information, support dialog, optional after-export feedback. Image viewer and existing report data processing were not changed. Feedback is triggered by download requests and by the browser after the print/PDF dialog closes; it does not assert that a file was saved. Feedback is never sent automatically.
 
-Installable app: choose Install App on the homepage for Windows, macOS, Android or iOS instructions, or accept your browser installation prompt. Wait for Offline shell ready before using offline.
-
-Phone review: square full-width viewer, width-first initial display, Fit shows the complete photo. Original Image opens a full-screen vertically stacked comparison on phones. Original stays read-only. Desktop comparison remains side-by-side.
+The application is available for free use on this website. The public deployment is not a declaration of open-source licensing; no new redistribution, resale, or modification rights are granted by this notice. Third-party components retain their own licenses. Contact the project maintainer for licensing questions.
