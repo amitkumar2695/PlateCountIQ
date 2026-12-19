@@ -1,0 +1,14 @@
+/* Only the app-install experience; existing workspace styles remain untouched. */
+.install-app-trigger{margin-top:16px;min-height:44px;background:white;color:#146353;border:1px solid #6aa696;border-radius:8px;padding:8px 18px;font-weight:650;cursor:pointer}
+html.cc-standalone .install-app-trigger{display:none}
+.cc-install-dialog{width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);box-sizing:border-box;overflow:auto;padding:22px;border:1px solid #b8d2ca;border-radius:16px;background:#fff;color:#103c38;box-shadow:0 12px 40px #102c4526}
+.cc-install-dialog::backdrop{background:#102c4570}
+.cc-install-head{display:flex;align-items:flex-start;gap:12px;margin:0 0 16px}
+.cc-install-head img{flex:none}.cc-install-head div{flex:1;min-width:0}.cc-install-head h2{margin:0;font-size:21px}.cc-install-head p{margin:4px 0 0;font-size:14px;color:#516c65}
+.cc-install-close{margin-left:auto;min-width:44px;height:44px;font-size:26px;line-height:1}
+.cc-install-dialog label{display:block;font-weight:650;margin-top:12px}.cc-install-dialog select{width:100%;margin:7px 0 4px;min-height:44px}
+.cc-install-dialog h3{margin:14px 0 6px;font-size:16px}.cc-install-dialog ol{padding-left:22px;margin:8px 0;line-height:1.55}.cc-install-dialog li+li{margin-top:8px}
+.cc-install-dialog .cc-install-note{font-size:14px;color:#44695e;border-top:1px solid #d5e4de;padding-top:12px;margin:16px 0 0}
+#cc-install-now{width:100%;min-height:44px}#cc-install-status:empty{display:none}
+.cc-install-dialog [hidden]{display:none!important}
+@media(max-width:480px){.cc-install-dialog{padding:16px}.cc-install-head img{width:40px;height:40px}}

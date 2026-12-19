@@ -5,3 +5,5 @@ Compiled static release for GitHub Pages at https://amitkumar2695.github.io/Colo
 Publish the main branch from the repository root in Settings → Pages. The already-compiled release needs no build workflow. It contains UI-R6, EXPORT-3COUNTS-R4 and the approved ColonyCounter branding. Application data stays in browser-local storage; use the application backup and restore controls to move saved reviews between origins. Never add photos, project records or backup files to this public repository.
 
 This repository contains deployment files only. Keep the editable source separately.
+
+Installable app: choose Install App on the homepage for Windows, macOS, Android or iOS instructions, or accept your browser installation prompt. Wait for Offline shell ready before using offline.
