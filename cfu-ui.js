@@ -3,8 +3,8 @@
   const key='cfucounter-feedback-disabled-v1';
   const doc=document;
   const get=id=>doc.getElementById(id);
-  const about=get('cfu-about'),support=get('cfu-support'),popup=get('cfu-feedback-popup');
-  if(!about||!support||!popup)return;
+  const about=get('cfu-about'),popup=get('cfu-feedback-popup');
+  if(!about||!popup)return;
   const enabled=get('cfu-feedback-enabled'),never=get('cfu-no-more'),rating=get('cfu-rating'),link=get('cfu-feedback-open');
   let suppressed=false,lastFormat='',timer=0;
   try {suppressed=localStorage.getItem(key)==='1';}catch{}
@@ -15,12 +15,11 @@
   function dismiss(){popup.hidden=true;}
   get('cfu-dismiss').addEventListener('click',dismiss);get('cfu-later').addEventListener('click',dismiss);
   doc.addEventListener('keydown',e=>{if(e.key==='Escape'&&!popup.hidden)dismiss()});
-  for(const d of [about,support]){
+  for(const d of [about]){
     for(const button of d.querySelectorAll('[data-cfu-close]'))button.addEventListener('click',()=>d.close());
     d.addEventListener('click',e=>{if(e.target===d){const b=d.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)d.close()}});
   }
   window.addEventListener('cfucounter:about',e=>{const section=['privacy','terms','intended','license','feedback'].includes(e.detail)?e.detail:'privacy';if(!about.open)about.showModal();get('cfu-'+section)?.scrollIntoView?.({block:'start'});});
-  window.addEventListener('cfucounter:support',()=>{if(!support.open)support.showModal()});
   const baseLink=link?.getAttribute('href')||'';
   function prepareLink(){
     if(!link||!baseLink)return;
