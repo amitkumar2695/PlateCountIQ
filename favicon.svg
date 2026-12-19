@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img"><title>ColonyCounter</title><g fill="#102C45">
+<circle cx="105" cy="145" r="101"/>
+<circle cx="105" cy="145" r="92" fill="#FFF7E4"/>
+<circle cx="105" cy="145" r="86" fill="#006F70"/>
+<g fill="#FFF7E4"><circle cx="53" cy="134" r="17"/><circle cx="114" cy="187" r="19"/><circle cx="85" cy="94" r="12"/></g>
+<g stroke-linecap="round"><path d="M207 120L237 159" stroke="#102C45" stroke-width="35"/>
+<circle cx="170" cy="77" r="69" fill="#FFF7E4"/>
+<circle cx="170" cy="77" r="63"/>
+<circle cx="170" cy="77" r="46" fill="#006F70"/>
+<circle cx="170" cy="77" r="27" fill="#FFF7E4"/>
+</g></g></svg>

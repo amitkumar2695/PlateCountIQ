@@ -1,0 +1,27 @@
+{
+  "name": "ColonyCounter",
+  "short_name": "ColonyCounter",
+  "start_url": "/ColonyCounter/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/ColonyCounter/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/ColonyCounter/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/ColonyCounter/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "/ColonyCounter/",
+  "scope": "/ColonyCounter/",
+  "theme_color": "#103c38",
+  "background_color": "#f2f6f3"
+}
